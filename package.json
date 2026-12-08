@@ -1,0 +1,26 @@
+{
+  "name": "@leozhang325/stop-that-shit",
+  "version": "0.2.6",
+  "description": "Keep agent work bounded and reduce defensive wording in Agnes Harness.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
